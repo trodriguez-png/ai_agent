@@ -1,0 +1,7 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "Using python to build an AI Agent"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["google-genai==1.12.1", "python-dotenv==1.1.0"]
